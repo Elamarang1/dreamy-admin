@@ -21,6 +21,7 @@ import { CKEditorModule } from '@ckeditor/ckeditor5-angular';
 import { NgxDropzoneModule } from 'ngx-dropzone';
 // search module
 import { SharedModule } from 'src/app/shared/shared.module';
+import { SelectDropDownModule } from "ngx-select-dropdown";
 
 
 @NgModule({
@@ -35,8 +36,9 @@ import { SharedModule } from 'src/app/shared/shared.module';
     GalleryModule,
     CKEditorModule,
     NgxDropzoneModule,
-    SharedModule
-  ],
+    SharedModule,
+    SelectDropDownModule
+],
   exports: [SubCategoryComponent],
   bootstrap: [SubCategoryComponent],
   providers: [

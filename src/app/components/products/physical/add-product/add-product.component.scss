@@ -1,0 +1,22 @@
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.imgUpload {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.box-input-file {
+  width: 100%;
+}
+
+.imgUpload {
+  width: 100%;          /* 👈 takes full 50% column width */
+  height: auto;         /* keeps image ratio */
+  max-height: 220px;    /* optional */
+  object-fit: contain;  /* no crop */
+  border: 1px dashed #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}

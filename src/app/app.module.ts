@@ -21,7 +21,8 @@ import { InvoiceModule } from './components/invoice/invoice.module';
 import { SettingModule } from './components/setting/setting.module';;
 import { ReportsModule } from './components/reports/reports.module';
 import { AuthModule } from './components/auth/auth.module';
-
+import { SelectDropDownModule } from 'ngx-select-dropdown'
+import { HttpClientModule } from '@angular/common/http';
 @NgModule({
   declarations: [
     AppComponent,
@@ -45,7 +46,9 @@ import { AuthModule } from './components/auth/auth.module';
     MediaModule,
     MenusModule,
     UsersModule,
-    AgGridModule
+    AgGridModule,
+    SelectDropDownModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]

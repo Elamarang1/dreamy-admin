@@ -55,6 +55,14 @@ const routes: Routes = [
         }
       },
       {
+  path: 'physical/update-product/:id',
+  component: AddProductComponent,
+  data: {
+    title: 'Update Product',
+    breadcrumb: 'Update Product'
+  }
+},
+      {
         path: 'digital/digital-category',
         component: DigitalCategoryComponent,
         data: {
